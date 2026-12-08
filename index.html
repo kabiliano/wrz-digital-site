@@ -3,18 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>WRZ Ops — L'agent IA qui connaît vos procédures</title>
-<meta name="description" content="WRZ Ops transforme vos documents, procédures et historiques en un agent IA que toute votre équipe peut consulter, 24h/24. Par les créateurs de WRZ Digital.">
+<title>WRZ Ops — Vos demandes traitées de bout en bout, vous validez</title>
+<meta name="description" content="Une équipe d'agents IA trie vos mails, vérifie l'historique et vos documents, prépare réponses, rendez-vous et suivi réglementaire. Vous validez. Pour syndics, gestionnaires et agences.">
 <meta name="google-site-verification" content="gm34JeRuo1UgUIASm-txMjkqfoHVx0PmT6n43sKWp_k" />
 <link rel="canonical" href="https://wrz-digital.com/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://wrz-digital.com/">
-<meta property="og:title" content="WRZ Ops — L'agent IA qui connaît vos procédures">
-<meta property="og:description" content="WRZ Ops transforme vos documents, procédures et historiques en un agent IA que toute votre équipe peut consulter, 24h/24. Par les créateurs de WRZ Digital.">
+<meta property="og:title" content="WRZ Ops — Vos demandes traitées de bout en bout, vous validez">
+<meta property="og:description" content="Une équipe d'agents IA trie vos mails, vérifie l'historique et vos documents, prépare réponses, rendez-vous et suivi réglementaire. Vous validez. Pour syndics, gestionnaires et agences.">
 <meta property="og:image" content="https://wrz-digital.com/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="WRZ Ops — L'agent IA qui connaît vos procédures">
-<meta name="twitter:description" content="WRZ Ops transforme vos documents, procédures et historiques en un agent IA que toute votre équipe peut consulter, 24h/24.">
+<meta name="twitter:title" content="WRZ Ops — Vos demandes traitées de bout en bout, vous validez">
+<meta name="twitter:description" content="Une équipe d'agents IA trie vos mails, vérifie l'historique et vos documents, prépare réponses, rendez-vous et suivi réglementaire. Vous validez. Pour syndics, gestionnaires et agences.">
 <meta name="twitter:image" content="https://wrz-digital.com/og-image.png">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="/icons/icon-32.png">
@@ -309,6 +309,26 @@ footer { border-top: 1px solid var(--border); padding: 44px 0 36px; }
 ::selection { background: var(--accent); color: #05130f; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
+
+.nav-links { margin-left: 28px; margin-right: 16px; }
+/* ── Circuits (mails, conformité, point du matin) ── */
+.hero-for { font-size: 14px; color: var(--text2); margin: -6px 0 26px; max-width: 560px; line-height: 1.55; }
+.loops { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+@media (max-width: 980px) { .loops { grid-template-columns: 1fr; max-width: 620px; margin: 0 auto; } }
+.loop { background: var(--bg2); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px 22px; }
+.loop-head { display: flex; gap: 14px; align-items: center; margin-bottom: 18px; }
+.loop-icon { width: 38px; height: 38px; border-radius: 10px; display: flex; align-items: center; justify-content: center; background: var(--accent-dim); border: 1px solid rgba(0,224,160,.3); color: var(--accent); font-size: 16px; flex-shrink: 0; }
+.loop-head .tag { font-family: var(--mono); font-size: 10.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+.loop-head h3 { font-size: 17px; margin-top: 2px; }
+.loop ol { list-style: none; counter-reset: st; display: flex; flex-direction: column; gap: 0; }
+.loop li { counter-increment: st; position: relative; padding: 0 0 16px 34px; font-size: 13.5px; color: var(--text2); line-height: 1.5; }
+.loop li::before { content: counter(st); position: absolute; left: 0; top: 0; width: 22px; height: 22px; border-radius: 50%; border: 1px solid var(--border2, rgba(255,255,255,.14)); font-family: var(--mono); font-size: 10.5px; display: flex; align-items: center; justify-content: center; color: var(--text2); }
+.loop li:not(:last-child)::after { content: ''; position: absolute; left: 11px; top: 24px; bottom: 2px; width: 1px; background: var(--border); }
+.loop li b { display: block; color: var(--text); font-weight: 600; font-size: 13.5px; margin-bottom: 2px; }
+.loop li.human::before { content: '✓'; background: var(--accent); border-color: var(--accent); color: #0a0c10; font-weight: 700; }
+.loop li.human b { color: var(--accent); }
+.loops-note { margin-top: 18px; padding: 16px 20px; border: 1px dashed rgba(0,224,160,.35); border-radius: var(--radius); background: var(--accent-dim); font-size: 14px; color: var(--text2); text-align: center; }
+.loops-note strong { color: var(--accent); }
 /* ── Téléphone : rien ne doit dépasser la largeur de l'écran ── */
 html, body { overflow-x: clip; }
 @media (max-width: 600px) {
@@ -328,9 +348,8 @@ html, body { overflow-x: clip; }
       <strong>WRZ OPS</strong>
     </a>
     <div class="nav-links">
-      <a href="#probleme">Le problème</a>
+      <a href="#circuits">Ce qui tourne</a>
       <a href="#fonctionnalites">Fonctionnalités</a>
-      <a href="#comment">Comment ça marche</a>
       <a href="/tarifs/">Tarifs</a>
       <a href="#faq">FAQ</a>
       <a href="/diagnostic-ops" class="nav-diag">Diagnostic</a>
@@ -346,24 +365,25 @@ html, body { overflow-x: clip; }
   <div class="hero-glow"></div>
   <div class="wrap hero-grid">
     <div>
-      <span class="eyebrow"><span class="dot"></span>Agent IA · Opérations</span>
-      <h1>Le collègue qui connaît <em>toutes</em> vos procédures — et qui répond toujours du premier coup.</h1>
-      <p class="lead">WRZ Ops transforme vos documents, procédures et historiques d'intervention en un agent IA que toute votre équipe peut consulter, 24h/24 — sans attendre que la bonne personne soit disponible.</p>
+      <span class="eyebrow"><span class="dot"></span>Agents IA · Syndics, gestion, agences</span>
+      <h1>Vos demandes traitées de bout en bout. <em>Vous n'avez plus qu'à valider.</em></h1>
+      <p class="lead">Mails de copropriétaires, rapports de vérification, relances, rendez-vous : une équipe d'agents IA trie chaque demande, vérifie l'historique et vos documents, puis prépare la réponse et les actions. Vous relisez, vous validez, c'est fait.</p>
+      <p class="hero-for">Pour les syndics de copropriété, gestionnaires de patrimoine et agences immobilières — et pour tout service qui croule sous les demandes.</p>
       <div class="hero-ctas">
         <a class="btn btn-primary" href="https://ops.wrz-digital.com/essai.html" target="_blank" rel="noopener">Essayer gratuitement →</a>
         <a class="btn btn-ghost" href="#contact">Parler à un expert</a>
       </div>
       <div class="hero-trust">
-        <span>Propulsé par Claude (Anthropic)</span>
+        <span>Rien ne part sans votre validation</span>
+        <span>Point de la journée chaque matin à 7 h</span>
         <span>Données cloisonnées par organisation</span>
-        <span>Installable comme une app</span>
       </div>
     </div>
 
     <div class="demo-card" id="demoCard">
       <div class="demo-bar">
         <div class="lights"><i></i><i></i><i></i></div>
-        ops.wrz-digital.com
+        ops.wrz-digital.com · boîte de réception
       </div>
       <div class="demo-body" id="demoBody"></div>
     </div>
@@ -376,25 +396,67 @@ html, body { overflow-x: clip; }
   <div class="wrap">
     <div class="section-head reveal">
       <span class="eyebrow"><span class="dot"></span>Le constat</span>
-      <h2>Le même problème, posé différemment</h2>
-      <p>Ce ne sont jamais des questions compliquées. C'est juste que la réponse n'est jamais au bon endroit au bon moment.</p>
+      <h2>Le temps ne se perd pas sur les gros dossiers</h2>
+      <p>Il se perd dans les petites tâches qui s'accumulent : trier, retrouver, relancer, suivre. Personne n'a été embauché pour ça, et pourtant tout le monde y passe ses journées.</p>
     </div>
     <div class="problem-grid">
       <div class="problem-card reveal">
-        <div class="glyph">01 — GOULOT</div>
-        <p class="headline">La bonne réponse existe. Mais une seule personne la connaît.</p>
-        <p class="sub">Et le jour où elle est en congé, en intervention ou injoignable, tout le monde attend.</p>
+        <div class="glyph">01 — BOÎTE MAIL</div>
+        <p class="headline">Les demandes arrivent plus vite qu'on ne les traite.</p>
+        <p class="sub">Une fuite, un interphone en panne, un copropriétaire qui relance pour la 3e fois : chaque mail oblige à retrouver l'historique, le contrat et le bon prestataire.</p>
       </div>
       <div class="problem-card reveal">
-        <div class="glyph">02 — ONBOARDING</div>
-        <p class="headline">Chaque nouvelle recrue repose les mêmes questions.</p>
-        <p class="sub">Trois semaines à mobiliser vos meilleurs éléments juste pour transmettre ce qu'ils savent déjà.</p>
+        <div class="glyph">02 — ÉCHÉANCES</div>
+        <p class="headline">Les vérifications réglementaires vivent dans un tableur… quand il est à jour.</p>
+        <p class="sub">Ascenseurs, sécurité incendie, portes de garage : une échéance oubliée ou une réserve jamais levée, c'est un risque et une responsabilité.</p>
       </div>
       <div class="problem-card reveal">
-        <div class="glyph">03 — DOCUMENTATION</div>
-        <p class="headline">Vos procédures dorment dans un PDF que personne n'ouvre.</p>
-        <p class="sub">Trop long à chercher sur le terrain, donc personne ne le fait — et l'expérience se perd.</p>
+        <div class="glyph">03 — SUIVI</div>
+        <p class="headline">Le suivi repose sur la mémoire de chacun.</p>
+        <p class="sub">Rappeler le prestataire, confirmer un rendez-vous, préparer le point du lundi : dès que quelqu'un est absent, plus personne ne sait où en est le dossier.</p>
       </div>
+    </div>
+  </div>
+</section>
+
+<section id="circuits">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow"><span class="dot"></span>Ce qui tourne pendant que vous travaillez</span>
+      <h2>Des circuits complets, pas juste des réponses</h2>
+      <p>Chaque demande suit un circuit de bout en bout. Les agents trient, vérifient et préparent. Vous gardez la décision.</p>
+    </div>
+    <div class="loops">
+      <div class="loop reveal">
+        <div class="loop-head"><span class="loop-icon">✉</span><div><span class="tag">Circuit 1</span><h3>Les mails entrants</h3></div></div>
+        <ol>
+          <li><b>Tri</b> Le Manager lit chaque demande et la confie au bon expert : plomberie, électricité, administratif…</li>
+          <li><b>Vérification</b> L'expert consulte l'historique de l'expéditeur, vos documents, vos données et l'agenda.</li>
+          <li><b>Préparation</b> Il rédige la réponse et propose un rendez-vous ou un rappel si besoin.</li>
+          <li class="human"><b>Vous validez</b> Un clic pour envoyer, corriger ou refuser. Rien ne part sans vous.</li>
+        </ol>
+      </div>
+      <div class="loop reveal">
+        <div class="loop-head"><span class="loop-icon">✓</span><div><span class="tag">Circuit 2</span><h3>La conformité réglementaire</h3></div></div>
+        <ol>
+          <li><b>Réception</b> Un rapport de vérification arrive par mail : ascenseur, incendie, électricité…</li>
+          <li><b>Extraction</b> L'agent Conformité en extrait les réserves et les rattache au bon bâtiment.</li>
+          <li><b>Suivi</b> Échéances, vérifications en retard ou à planifier : tout est suivi, bâtiment par bâtiment.</li>
+          <li class="human"><b>Vous validez</b> Les réserves n'existent qu'une fois validées, puis restent suivies jusqu'à leur levée.</li>
+        </ol>
+      </div>
+      <div class="loop reveal">
+        <div class="loop-head"><span class="loop-icon">☀</span><div><span class="tag">Circuit 3</span><h3>Le point du matin</h3></div></div>
+        <ol>
+          <li><b>7 h</b> Chaque matin, un rapport arrive dans la boîte mail des responsables.</li>
+          <li><b>Aujourd'hui</b> Les rendez-vous et rappels du jour, déjà validés.</li>
+          <li><b>Vigilance</b> Les vérifications en retard, celles à planifier et les réserves encore ouvertes.</li>
+          <li class="human"><b>Vous arrivez prêt</b> Vous savez quoi traiter en premier avant même d'ouvrir votre boîte.</li>
+        </ol>
+      </div>
+    </div>
+    <div class="loops-note reveal">
+      <strong>Vous gardez la main.</strong> Les agents proposent, un humain valide. Et pour chaque demande, vous voyez ce que l'agent a vérifié avant de répondre.
     </div>
   </div>
 </section>
@@ -402,9 +464,9 @@ html, body { overflow-x: clip; }
 <section id="fonctionnalites">
   <div class="wrap">
     <div class="section-head reveal">
-      <span class="eyebrow"><span class="dot"></span>La réponse</span>
-      <h2>Un agent qui a vraiment lu vos documents</h2>
-      <p>Pas un chatbot générique qui invente des réponses plausibles. Un agent qui cite vos propres procédures, pour votre organisation, avec votre historique.</p>
+      <span class="eyebrow"><span class="dot"></span>Sous le capot</span>
+      <h2>Une équipe d'experts, pas un chatbot</h2>
+      <p>Pas une IA générique qui invente des réponses plausibles : des experts qui s'appuient sur vos documents, vos données et votre historique.</p>
     </div>
     <div class="bento">
       <div class="bento-card b-lg b-tall reveal">
@@ -412,15 +474,16 @@ html, body { overflow-x: clip; }
         <div>
           <span class="tag">Multi-agents</span>
           <h3>Plusieurs experts, un seul point d'entrée</h3>
-          <p>Un Manager IA route chaque question vers l'expert le plus pertinent. Quand le sujet touche plusieurs métiers, il consulte plusieurs experts, les fait débattre entre eux, puis tranche en une réponse claire.</p>
+          <p>Un Manager oriente chaque demande vers l'expert le plus pertinent. Quand le sujet touche plusieurs métiers (une fuite près d'un tableau électrique, un sinistre à déclarer), il consulte plusieurs experts, les fait débattre, puis tranche.</p>
+          <p style="margin-top:10px">Votre équipe peut aussi leur poser ses questions directement, comme à un collègue.</p>
         </div>
       </div>
       <div class="bento-card reveal">
         <div class="mark">◐</div>
         <div>
-          <span class="tag">Base documentaire</span>
-          <h3>Vos PDF deviennent des réponses</h3>
-          <p>Chargez vos procédures et manuels, même scannés : les experts y cherchent la bonne page et la citent en source.</p>
+          <span class="tag">Vos documents</span>
+          <h3>Ils s'appuient sur vos documents</h3>
+          <p>Contrats, règlements, procédures, manuels, même scannés : les experts y cherchent la bonne page et la citent.</p>
         </div>
       </div>
       <div class="bento-card reveal">
@@ -434,9 +497,9 @@ html, body { overflow-x: clip; }
       <div class="bento-card reveal">
         <div class="mark">↻</div>
         <div>
-          <span class="tag">Historique</span>
-          <h3>Rien ne se perd</h3>
-          <p>Chaque conversation est conservée et consultable, comme une mémoire d'équipe partagée.</p>
+          <span class="tag">Traçabilité</span>
+          <h3>Vous voyez ce qu'ils ont vérifié</h3>
+          <p>Chaque réponse préparée montre les étapes : historique consulté, documents ouverts, agenda vérifié.</p>
         </div>
       </div>
       <div class="bento-card b-lg reveal">
@@ -458,22 +521,23 @@ html, body { overflow-x: clip; }
     <div class="section-head reveal">
       <span class="eyebrow"><span class="dot"></span>Mise en place</span>
       <h2>Trois étapes, pas un projet informatique</h2>
+      <p>On s'occupe de la mise en place avec vous, à partir de vos vrais mails et de vos vrais documents.</p>
     </div>
     <div class="steps reveal">
       <div class="step">
         <div class="n">01</div>
-        <h3>Vous chargez vos documents</h3>
-        <p>Procédures, fiches techniques, historiques — glissez-les, l'agent les indexe et les cite en réponse.</p>
+        <h3>On branche vos demandes</h3>
+        <p>Vos mails entrants sont transférés vers WRZ Ops, et vos documents chargés : contrats, procédures, liste des bâtiments et des prestataires.</p>
       </div>
       <div class="step">
         <div class="n">02</div>
-        <h3>Vous configurez vos agents</h3>
-        <p>Un ou plusieurs experts, chacun avec son domaine — maintenance, support, qualité, ce dont votre activité a besoin.</p>
+        <h3>On règle vos experts et vos circuits</h3>
+        <p>Les experts dont votre activité a besoin, vos échéances réglementaires, les personnes qui reçoivent le point du matin.</p>
       </div>
       <div class="step">
         <div class="n">03</div>
-        <h3>Votre équipe pose ses questions</h3>
-        <p>Sur le terrain ou au bureau, installé comme une app — une réponse sourcée, tout de suite.</p>
+        <h3>Votre équipe valide</h3>
+        <p>Les demandes arrivent préparées. Votre équipe relit, valide en un clic, et pose ses questions aux experts quand elle en a besoin.</p>
       </div>
     </div>
   </div>
@@ -484,11 +548,11 @@ html, body { overflow-x: clip; }
     <div class="founder reveal">
       <div class="founder-mark"><span></span></div>
       <div>
-        <p><strong>WRZ Ops est conçu par l'équipe de WRZ Digital</strong>, l'agence qui construit des sites web et du marketing digital pour des artisans et des TPE en France.</p>
+        <p><strong>WRZ Ops est conçu et accompagné par WRZ Digital.</strong> Un interlocuteur unique, de la mise en place au suivi : on part de votre quotidien, pas d'un logiciel générique dans lequel il faudrait vous faire entrer.</p>
         <div class="founder-stats">
-          <div><div class="num">5-7 j</div><div class="lbl">Délai de livraison</div></div>
-          <div><div class="num">30 j</div><div class="lbl">Garantie satisfait</div></div>
-          <div><div class="num">100%</div><div class="lbl">Accompagnement humain</div></div>
+          <div><div class="num">100 %</div><div class="lbl">Actions validées par un humain</div></div>
+          <div><div class="num">7 h</div><div class="lbl">Le point de la journée, chaque matin</div></div>
+          <div><div class="num">1</div><div class="lbl">Interlocuteur, de A à Z</div></div>
         </div>
       </div>
     </div>
@@ -503,6 +567,14 @@ html, body { overflow-x: clip; }
     </div>
     <div class="faq-list reveal">
       <div class="faq-item" data-open="false">
+        <button class="faq-q" aria-expanded="false">L'IA peut-elle envoyer un mail sans mon accord ?<span class="icon">+</span></button>
+        <div class="faq-a"><p>Non. Sur les demandes entrantes, les agents proposent : une réponse, un rendez-vous, un rappel, des réserves à enregistrer. Rien n'est envoyé ni inscrit tant qu'un membre de votre équipe ne l'a pas validé.</p></div>
+      </div>
+      <div class="faq-item" data-open="false">
+        <button class="faq-q" aria-expanded="false">Je ne suis pas syndic : est-ce fait pour moi ?<span class="icon">+</span></button>
+        <div class="faq-a"><p>Oui, si votre équipe traite beaucoup de demandes répétitives. Les experts et les circuits se règlent selon votre activité : service technique, gestion locative, PME de services… Décrivez-nous votre quotidien, on vous dit franchement si ça a du sens.</p></div>
+      </div>
+      <div class="faq-item" data-open="false">
         <button class="faq-q" aria-expanded="false">Mes données sont-elles partagées avec d'autres clients ?<span class="icon">+</span></button>
         <div class="faq-a"><p>Non. Chaque organisation dispose de ses propres documents, conversations et agents, strictement cloisonnés — personne d'autre n'y a accès.</p></div>
       </div>
@@ -516,7 +588,7 @@ html, body { overflow-x: clip; }
       </div>
       <div class="faq-item" data-open="false">
         <button class="faq-q" aria-expanded="false">Mon équipe doit-elle être technique pour l'utiliser ?<span class="icon">+</span></button>
-        <div class="faq-a"><p>Non — c'est une conversation, comme envoyer un message. L'invitation, la prise en main et le suivi sont accompagnés, comme pour nos sites WRZ Digital.</p></div>
+        <div class="faq-a"><p>Non. Valider une réponse, c'est un clic ; poser une question à un expert, c'est comme envoyer un message. La mise en place et la prise en main sont accompagnées.</p></div>
       </div>
     </div>
   </div>
@@ -622,21 +694,21 @@ html, body { overflow-x: clip; }
   // hero live demo — scripted exchange, typed once, respects reduced motion
   var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var script = [
-    { role: 'user', text: "Procédure si le client signale une odeur de brûlé sur l'installation ?" },
-    { role: 'ai', text: "Coupez l'alimentation générale immédiatement, ne pas réenclencher avant inspection. Vérifiez le disjoncteur dédié en premier.", source: "Procédure-sécurité-v3.pdf" },
-    { role: 'user', text: "Et si le disjoncteur est neuf ?" },
-    { role: 'ai', text: "Passez au point 4.2 : contrôle des connexions en amont du tableau avant toute remise sous tension.", source: "Procédure-sécurité-v3.pdf" }
+    { role: 'user', label: 'MAIL', text: "Mme Martin, Résidence Les Tilleuls : « Fuite d'eau au plafond de ma cuisine depuis ce matin, c'est la 2e fois ! »" },
+    { role: 'ai', label: 'MGR', text: "Demande urgente : plomberie. Je la confie à l'expert Plomberie." },
+    { role: 'ai', text: "Vérifié : 1er signalement le 12/09 au même lot · contrat d'entretien plomberie · créneaux libres jeudi.", source: "Contrat-plomberie-2026.pdf" },
+    { role: 'ai', text: "Préparé : réponse à Mme Martin + RDV plombier jeudi 9 h.", source: "À valider · 1 clic" }
   ];
   var body = document.getElementById('demoBody');
 
-  function initials(role) { return role === 'user' ? 'MOI' : 'IA'; }
+  function initials(msg) { return msg.label || (msg.role === 'user' ? 'MOI' : 'IA'); }
 
   function renderRow(msg, cb) {
     var row = document.createElement('div');
     row.className = 'demo-row ' + msg.role;
     var avatarClass = msg.role === 'user' ? 'me' : 'ai';
     row.innerHTML =
-      '<div class="demo-avatar ' + avatarClass + '">' + initials(msg.role) + '</div>' +
+      '<div class="demo-avatar ' + avatarClass + '">' + initials(msg) + '</div>' +
       '<div class="demo-bubble"></div>';
     body.appendChild(row);
     var bubble = row.querySelector('.demo-bubble');
